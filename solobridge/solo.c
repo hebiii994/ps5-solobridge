@@ -14,7 +14,7 @@
 #define SOLO_VID 0x1235
 
 // PID Focusrite accettati: Solo 3a gen (testata) e 2i2 3a gen.
-static const uint16_t solo_pids[] = { 0x8211, 0x8210 };
+static const uint16_t solo_pids[] = { 0x8211, 0x8210, 0x8202 };
 
 static int solo_pid_ok(uint16_t pid) {
   for (size_t i = 0; i < sizeof(solo_pids) / sizeof(solo_pids[0]); i++)
